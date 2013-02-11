@@ -5,3 +5,4 @@
 * Changed tasks managment.
 * Removed unused tables.
 * Added options table for main configuration params.
+* Added sample actions and sample plugin.
