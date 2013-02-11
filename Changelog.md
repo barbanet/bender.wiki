@@ -1,4 +1,4 @@
-## Version 0.0.2
+### Version 0.0.2
 
 * Changed database access from mysql_ to PDO.
 * Added core models.
